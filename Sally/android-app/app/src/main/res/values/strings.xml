@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sally</string>
+    <string name="status_disconnected">Desconectado</string>
+    <string name="btn_connect">Conectar BLE</string>
+    <string name="btn_disconnect">Desconectar</string>
+    <string name="monitor_ble">Monitor BLE</string>
+    <string name="clear">Limpar</string>
+</resources>
